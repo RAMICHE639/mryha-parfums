@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maison RYHA — Extraits de parfums Homme & Femme</title>
+  <meta name="description" content="Maison RYHA : extraits de parfums homme et femme, haute qualité à prix accessibles. Livraison partout au Maroc, commande sur WhatsApp." />
+  <meta name="theme-color" content="#4A0420" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/favicon.png" />
+  <link rel="preload" as="image" href="assets/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Montserrat:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== INTRO LOGO ===== -->
+  <div id="intro" aria-hidden="true">
+    <img src="assets/logo.png" alt="" class="intro-logo" />
+  </div>
+
+  <!-- ===== BANDEAU ===== -->
+  <div class="topbar">
+    <span id="topbar-livraison">Livraison partout au Maroc</span>
+    <span class="sep"></span>
+    <span>Promo : 80 DH au lieu de 100 DH</span>
+  </div>
+
+  <!-- ===== HEADER ===== -->
+  <header class="header" id="header">
+    <a href="#" class="brand" aria-label="M.RYHA Parfums — accueil">
+      <img src="assets/logo.png" alt="M.RYHA Parfums" width="64" height="64" />
+    </a>
+    <nav class="nav">
+      <a href="#homme">Homme</a>
+      <a href="#femme">Femme</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <button class="cart-btn" id="open-cart" aria-label="Ouvrir le panier">
+      <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h2l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.6a1.5 1.5 0 0 0 1.5-1.1L21 8H6.2"/><circle cx="9.5" cy="20" r="1.3"/><circle cx="17.5" cy="20" r="1.3"/></svg>
+      <span class="cart-count" id="cart-count">0</span>
+    </button>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section class="hero">
+    <div class="hero-inner">
+      <img src="assets/logo.png" alt="M.RYHA Parfums" class="hero-logo" width="170" height="170" />
+      <p class="eyebrow">Maison RYHA · Extraits de parfums</p>
+      <h1>L'élégance <em>en un sillage</em></h1>
+      <p class="hero-text">Haute qualité, prix accessibles. Des extraits de parfum pour lui et pour elle, faits avec passion.</p>
+      <div class="hero-cta">
+        <a href="#homme" class="btn btn-light">Parfums Homme</a>
+        <a href="#femme" class="btn btn-outline-light">Parfums Femme</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== AVANTAGES ===== -->
+  <section class="perks">
+    <div class="perk"><h3>Extraits de parfum</h3><p>Haute concentration, tenue longue durée</p></div>
+    <div class="perk"><h3>Livraison partout</h3><p>Partout au Maroc</p></div>
+    <div class="perk"><h3>Conseil personnalisé</h3><p>Sur WhatsApp : 06 82 23 24 66</p></div>
+  </section>
+
+  <!-- ===== PRODUITS ===== -->
+  <main>
+    <section class="collection" id="homme">
+      <div class="section-head">
+        <p class="eyebrow">Collection</p>
+        <h2>Pour <em>Homme</em></h2>
+      </div>
+      <div class="grid" id="grid-homme"></div>
+    </section>
+
+    <section class="collection alt" id="femme">
+      <div class="section-head">
+        <p class="eyebrow">Collection</p>
+        <h2>Pour <em>Femme</em></h2>
+      </div>
+      <div class="grid" id="grid-femme"></div>
+    </section>
+
+    <!-- ===== FAQ ===== -->
+    <section class="faq" id="faq">
+      <h2>Foire aux questions</h2>
+      <details open>
+        <summary>Livrez-vous dans tout le Maroc ?</summary>
+        <p>Oui, nous livrons partout au Maroc. Le délai et les détails de livraison vous sont confirmés sur WhatsApp après votre commande.</p>
+      </details>
+      <details>
+        <summary>C'est quoi un extrait de parfum ?</summary>
+        <p>C'est la forme la plus concentrée du parfum : il tient plus longtemps sur la peau. Chaque flacon Maison RYHA contient 50 ml.</p>
+      </details>
+      <details>
+        <summary>Comment passer commande ?</summary>
+        <p>Ajoutez vos parfums au panier, puis cliquez sur « Envoyer ma commande sur WhatsApp ». Votre commande est envoyée automatiquement, nous vous confirmons ensuite la livraison.</p>
+      </details>
+      <details>
+        <summary>Combien de temps tient le parfum ?</summary>
+        <p>La tenue dépend de la peau et du parfum ; nos extraits sont concentrés pour une tenue longue durée.</p>
+      </details>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <img src="assets/logo.png" alt="M.RYHA Parfums" width="90" height="90" loading="lazy" />
+    <p class="f-links"><a id="f-wa" href="#" target="_blank" rel="noopener">WhatsApp : 06 82 23 24 66</a> · <a id="f-ig" href="#" target="_blank" rel="noopener">Instagram @maison_ryha_</a></p>
+    <p class="f-note">Les noms de parfums cités sont la propriété de leurs marques respectives et servent uniquement à décrire l'inspiration olfactive. Maison RYHA n'est pas affiliée à ces marques.</p>
+    <p>© <span id="year"></span> Maison RYHA — Tous droits réservés</p>
+  </footer>
+
+  <!-- ===== PANIER ===== -->
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart" id="cart" aria-label="Panier" aria-hidden="true">
+    <div class="cart-head">
+      <h2>Mon panier</h2>
+      <button class="btn-frame" id="close-cart">Continuer mes achats</button>
+    </div>
+    <div class="cart-items" id="cart-items"></div>
+    <div class="cart-foot" id="cart-foot">
+      <div class="cart-total"><span>Total</span><span id="cart-total">0 DH</span></div>
+      <p class="cart-note" id="cart-note">Livraison partout au Maroc.</p>
+      <button class="btn btn-dark btn-wa" id="send-wa">Envoyer ma commande sur WhatsApp</button>
+    </div>
+  </aside>
+
+  <!-- ===== BOUTON WHATSAPP FLOTTANT ===== -->
+  <a class="wa-float" id="wa-float" href="#" target="_blank" rel="noopener" aria-label="Nous contacter sur WhatsApp">
+    <svg viewBox="0 0 32 32" width="30" height="30" fill="#fff"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7 0a8.7 8.7 0 0 1-4.3-3.8c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.9.9 3.9.8a3.3 3.3 0 0 0 2.2-1.5 2.7 2.7 0 0 0 .2-1.5c-.1-.2-.3-.3-.6-.4z"/></svg>
+  </a>
+
+  <!-- ===== TOAST ===== -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="products.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
